@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>每日信号雷达 2026-12-09</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2f;--muted:#95a3b8;--text:#edf2ff;--accent:#62d6ff;--line:#24314f;--hot:#ffb86b}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(circle at top,#17213d,var(--bg));color:var(--text);line-height:1.6}.wrap{max-width:980px;margin:0 auto;padding:32px 18px 80px}header{padding:28px 0 18px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em}h1{font-size:clamp(30px,6vw,56px);line-height:1.05;margin:8px 0 12px}.meta{color:var(--muted)}.hero,.card,.signals{background:rgba(18,26,47,.82);border:1px solid var(--line);border-radius:22px;padding:22px;margin:18px 0;box-shadow:0 20px 60px rgba(0,0,0,.25)}.hero strong{color:var(--hot)}.card-head{display:flex;gap:12px;align-items:center}.card h2{flex:1;margin:0;font-size:22px}.rank,.score{border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--accent);white-space:nowrap}.score{color:var(--hot)}p{margin:10px 0}details{margin-top:12px;color:var(--muted)}summary{cursor:pointer;color:var(--accent)}a{color:var(--accent);text-decoration:none}.signals li{margin:10px 0}.signals span{display:block;color:var(--muted);font-size:13px}@media(max-width:640px){.card-head{align-items:flex-start}.card h2{font-size:18px}.wrap{padding:20px 12px 60px}}
+</style>
+</head>
+<body><main class="wrap">
+<header>
+  <div class="eyebrow">ECOMMERCE PAINPOINT RADAR</div>
+  <h1>每日信号雷达</h1>
+  <div class="meta">2026-12-09 · 聚类 18 个 · 信号 20 条预览</div>
+</header>
+<section class="hero">
+  <p>今日主判断：<strong>AI Agent 接入店铺运营：商家/开发者需要让 AI 安全地读写 Shopify</strong></p>
+  <p>本报告基于 Reddit / Hacker News / Product Hunt / Shopify changelog / X 等公开信号自动聚类生成，用于发现电商商家的高频痛点和可验证产品机会。</p>
+</section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#1</span>
+      <h2>AI Agent 接入店铺运营：商家/开发者需要让 AI 安全地读写 Shopify</h2>
+      <span class="score">9/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>Shopify 2026 年密集发布 AI Toolkit、Flow 可由外部 Agent 管理、AI 安全检查，同时对未签名的 bot/agent 加严限流（Web Bot Auth），Catalog API 还开放了非 Shopify 品牌搜索——Agent 化运营与 Agent 购物的基础设施已就位，但商家侧的&#39;怎么安全用起来&#39;仍是空白</p>
+    <p><strong>可能产品：</strong>面向中小商家的 Shopify Agent 运营助手：通过 AI Toolkit 自然语言管理 Flow 自动化、批量改价/上架，内置权限审计与操作回滚；附带 Web Bot Auth 签名接入的 Agent 爬取/比价中间层</p>
+    <p><strong>今日验证动作：</strong>在 Shopify Community 和 r/shopify 搜索 &#39;AI Toolkit&#39; &#39;Flow agent&#39; 相关帖子，统计商家提问类型；用 AI Toolkit 跑通一个&#39;自然语言建 Flow&#39;的 demo，录 60 秒视频发到 X/Reddit 看互动与私信需求</p>
+    <details>
+      <summary>相关信号 6 条</summary>
+      <ul><li>Introducing the Shopify AI Toolkit</li><li>Shopify Flow: manage automations through AI Toolkit</li><li>Build with confidence: Shopify AI Toolkit&#39;s security check</li><li>Bots and agents should identify themselves via Web Bot Auth</li><li>Search brands that don&#39;t sell on Shopify in the Catalog API (beta)</li><li>Meet Shopify Dev Assistant: Build Shopify Apps Faster</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#2</span>
+      <h2>Shopify 应用安全合规强制升级（过期离线令牌、IP 白名单、网络访问声明、mTLS）</h2>
+      <span class="score">9/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>2027-01-01 前公共应用必须迁移到可过期离线令牌，距截止不足 4 周；Shopify 称 AI 驱动的应用生态攻击增加，正密集推出 IP 白名单/ASN、network_access、mTLS 等安全要求，大量中小开发者和长尾应用来不及改造</p>
+    <p><strong>可能产品：</strong>Shopify 应用安全合规扫描+迁移服务：一键检测令牌类型、刷新令牌持久化逻辑、IP/ASN 白名单配置，并提供付费代迁移（面向长尾/停更应用的开发者或收购方）</p>
+    <p><strong>今日验证动作：</strong>在 Shopify Community 开发者论坛、Reddit r/shopifyDev 搜索“expiring offline token”相关求助帖数量；在 Upwork 搜索同类迁移需求，统计近 30 天发布数与报价</p>
+    <details>
+      <summary>相关信号 8 条</summary>
+      <ul><li>Migrate to expiring offline access tokens before January 1, 2027</li><li>Security update: Offline token dates, new security features</li><li>Securing your app, together</li><li>More resilient refreshes for expiring offline access tokens</li><li>Restrict Admin API access with an IP allowlist</li><li>App IP allowlists now support apps with serverless hosting through ASNs</li><li>Secure your app with network access rules in `shopify.app.toml`</li><li>Card deposit endpoint now requires mTLS certificate</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#3</span>
+      <h2>API 破坏性变更频繁，App 开发者难以及时发现影响与线上故障</h2>
+      <span class="score">8/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>2026-10 / 2027-01 版本接连出现静默行为变化：草稿订单加折扣需新权限、分群查询语法改为 MATCHES、改地址自动重算税、首次登录触发 customers/enable webhook；Dev Dashboard 才刚开始展示 UI 扩展加载失败，说明&#39;变更→故障&#39;的可见性仍不足</p>
+    <p><strong>可能产品：</strong>Shopify Changelog 影响扫描器：连接 App 代码仓库/调用日志，自动比对 changelog 与实际使用的 mutation、字段、webhook，生成&#39;受影响清单+修复 PR 建议&#39;，并监控扩展加载失败率告警</p>
+    <p><strong>今日验证动作：</strong>整理近 6 个月 changelog 中的 breaking change 列表，在 Shopify Partners Slack/Discord 和 GitHub issues 搜索相关报错（如 apply_discounts_to_draft_orders），联系 5 个独立 App 开发者询问他们如何追踪版本升级</p>
+    <details>
+      <summary>相关信号 6 条</summary>
+      <ul><li>`draftOrderCreate` and `draftOrderUpdate` require the `apply_discounts_to_draft_orders` permission to add discounts</li><li>Updated function syntax on the segment query language</li><li>Updating an order&#39;s shipping address recalculates taxes as of API version 2026-10</li><li>First sign-ins to customer accounts now set Customer.state and send customers/enable webhooks</li><li>Next Generation Events now available in developer preview</li><li>Dev Dashboard now shows when checkout and customer account UI extensions fail to load</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#4</span>
+      <h2>旧版客户账户弃用，商家被迫迁移到新版客户账户体系</h2>
+      <span class="score">8/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>Legacy customer accounts 已对新店关闭并停止支持，2026 年内将公布最终下线日期；Web Pixels、Customer Account API、结账配置 webhook 都只围绕新版账户迭代，依赖旧账户的主题定制、会员/积分、追踪逻辑会集中失效</p>
+    <p><strong>可能产品：</strong>旧账户迁移体检+一键迁移工具：扫描主题 Liquid 中的旧账户模板、第三方 App 依赖、追踪像素断点，生成迁移清单并提供新版账户扩展替代组件（会员页、订单页、积分展示）</p>
+    <p><strong>今日验证动作：</strong>在 Shopify 社区论坛和 Reddit r/shopify 搜索 &#39;legacy customer accounts&#39; &#39;new customer accounts migration&#39; 近 90 天帖子，统计抱怨点；私信 5 个仍在用旧账户的会员制/订阅店铺，问迁移阻碍和愿付价格</p>
+    <details>
+      <summary>相关信号 4 条</summary>
+      <ul><li>Legacy customer accounts are now deprecated</li><li>Web Pixels now run on Customer Accounts and Order Status Page</li><li>New webhook to track updates to checkout and accounts configuration</li><li>`@inContext` directive added to the Customer Account API</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#5</span>
+      <h2>AI 代理购物与店内 AI 助手（WebMCP、Sidekick 嵌入）</h2>
+      <span class="score">8/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>Liquid/Hydrogen 店铺已默认开放 WebMCP 工具，AI 代理可搜索目录、操作购物车、进入结账；应用可通过 Sidekick Launch API 带预填提示唤起 Sidekick——“被 AI 代理正确读取和推荐”成为新的流量入口，商家缺乏可见性和优化手段</p>
+    <p><strong>可能产品：</strong>AI 代理可读性审计与优化工具（Agent SEO）：检测店铺 WebMCP 工具暴露、商品数据结构化程度、代理下单成功率，并给出商品数据修复建议；附带 Sidekick 场景化提示模板</p>
+    <p><strong>今日验证动作：</strong>用 Chrome WebMCP 实验功能对 5 家不同品类 Shopify 店铺跑一次代理购物流程，记录失败点（变体识别、库存、运费），整理成一页对比报告发到商家社群看反馈</p>
+    <details>
+      <summary>相关信号 3 条</summary>
+      <ul><li>WebMCP support for Liquid and Hydrogen storefronts</li><li>Start Sidekick conversations from your app</li><li>Filter Catalog search results by media type</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#6</span>
+      <h2>App 平台迁移潮：后台新 UI、Polaris 2.0、App Home 扩展与计费体系同时切换</h2>
+      <span class="score">7/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>2026-09 起 Shopify 后台换新外观并渐进推送，Polaris 2.0 RC 发布，App Home 可改为 Shopify 托管的 Preact 扩展；同时 Billing API 需迁移到 Shopify App Pricing，并显示本地货币估价——存量 App 面临 UI + 计费双重迁移</p>
+    <p><strong>可能产品：</strong>存量 App 迁移服务/工具包：Polaris 1→2 组件自动转换 codemod + Billing API → App Pricing 方案配置校验器；或面向 PHP/Python 开发者的迁移代办服务</p>
+    <p><strong>今日验证动作：</strong>在 Shopify App Store 抽样 30 个中小 App，检查其界面是否已适配新后台外观；在 Partners 社区发帖征集&#39;Polaris 2.0 迁移痛点&#39;，衡量有多少人愿意为 codemod 付费</p>
+    <details>
+      <summary>相关信号 6 条</summary>
+      <ul><li>Polaris 2.0 release candidate</li><li>Prepare your app for the Shopify admin&#39;s new look</li><li>Build App Home as a UI extension</li><li>Prepare your app for migration to Shopify App Pricing</li><li>Shopify App Store: Estimated local-currency prices</li><li>Build Shopify apps in PHP and Python with new official packages</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#7</span>
+      <h2>多地点履约、跨市场退货与运费配置复杂化</h2>
+      <span class="score">7/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>Shopify 宣布新一代履约体系、退货政策可按市场配置（Return policy profiles）、承运商服务不再自动加入默认运费模板（breaking change），POS 支持单笔订单混合自提与发货——多市场、多仓商家的配置复杂度骤增</p>
+    <p><strong>可能产品：</strong>跨市场履约与退货配置体检 App：扫描运费模板、承运商、退货政策与 Markets 设置的冲突和遗漏，一键生成各市场合规退货政策，并在承运商未挂载时告警</p>
+    <p><strong>今日验证动作：</strong>在 Shopify Community 搜索 &#39;carrier service not showing&#39; &#39;return policy markets&#39; 等关键词统计近 3 个月发帖量；访谈 3 个做多国销售的 Shopify 商家，确认运费/退货配置的实际出错频率</p>
+    <details>
+      <summary>相关信号 4 条</summary>
+      <ul><li>The next generation of Shopify fulfillment is coming</li><li>Return policy profiles are now available in the GraphQL Admin API</li><li>Carrier services will no longer be automatically added to the default shipping profile</li><li>Ship and carry out in a single order on POS is now available for Retail Pro Merchants using eligible tax software</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#8</span>
+      <h2>库存/退款/订阅操作强制幂等与审计，App 和 ERP 集成面临合规改造</h2>
+      <span class="score">7/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>库存调整和退款 mutation 的幂等键从可选变为强制，订阅计费新增 actor 字段追踪操作发起方，履约订单错误码细化；大量自建集成、ERP 同步脚本和中小 App 需在 API 版本升级前完成改造，否则出现重复扣库存、重复退款</p>
+    <p><strong>可能产品：</strong>Shopify 集成合规扫描器/中间层：检测代码或 API 调用日志中缺失幂等键、使用旧错误类型的请求，提供自动注入幂等键的代理层，并附带库存/退款操作审计日志看板</p>
+    <p><strong>今日验证动作：</strong>在 GitHub 搜索调用 inventoryAdjustQuantities / refundCreate 但未带 idempotency 的开源仓库数量；在 Shopify Partner Slack/论坛发帖询问有多少开发者因该变更出过重复扣库存问题</p>
+    <details>
+      <summary>相关信号 6 条</summary>
+      <ul><li>Making idempotency mandatory for inventory adjustments and refund mutations</li><li>Adding idempotency for inventory adjustments and refund mutations</li><li>Add actor field to subscription contract and billing attempt mutations</li><li>Improved user errors on the `fulfillmentOrderMove` mutation</li><li>Apply multiple holds to a single fulfillment order</li><li>Refund to Store Credit</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#9</span>
+      <h2>跨境税务与商品分类合规：Avalara 退场后税码/HS 编码空缺</h2>
+      <span class="score">7/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>ProductVariant.taxCode 随 Avalara AvaTax App 弃用而废弃，全球 HS 编码改为可统一设置；跨境卖家需要重新维护商品税务分类与关税编码，叠加 CDN 文件替换不再即时刷新，商品资料维护成本上升</p>
+    <p><strong>可能产品：</strong>AI 商品 HS 编码与税务分类批量打标工具：读取商品标题/描述/图片自动推荐全球及分国家 HS 编码，批量写回 Shopify，并标记高关税风险品</p>
+    <p><strong>今日验证动作：</strong>抽取 20 个跨境 Shopify 店铺的公开商品，用 LLM 试打 HS 编码并与人工报关编码对比准确率；在跨境卖家社群询问目前 HS 编码由谁维护、每月耗时多少</p>
+    <details>
+      <summary>相关信号 4 条</summary>
+      <ul><li>Deprecation of the `ProductVariant.taxCode` field</li><li>Global HS code is now supported  in GraphQL Admin API</li><li>Replacing or deleting a Shopify-hosted file no longer purges its CDN URL</li><li>View gift card maximum values</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#10</span>
+      <h2>API 2026-10/2027-01 版本破坏性变更与 Next Gen Events 迁移</h2>
+      <span class="score">7/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>2027-01 版本移除 automaticDiscounts 查询，Next Gen Events 作为经典 webhooks 继任者 GA，Tax 托管模式对 Admin API 写入新增校验，ShopifyQL 新增弃用警告——季度版本节点临近，依赖旧接口的应用面临静默失败</p>
+    <p><strong>可能产品：</strong>Shopify API 弃用/破坏性变更监控器：扫描应用代码库与运行时 API 调用日志，自动标出将被移除的字段与 webhook，生成迁移 PR；订阅制面向小型应用团队与代理商</p>
+    <p><strong>今日验证动作：</strong>写一个脚本解析 shopify.dev changelog 中带 “removed/deprecated/breaking” 的条目，对 3 个开源 Shopify 应用仓库做 grep 匹配，验证能否命中真实待迁移代码</p>
+    <details>
+      <summary>相关信号 7 条</summary>
+      <ul><li>The `automaticDiscounts` query is removed in API version 2027-01</li><li>More control over commerce updates with Next Gen Events</li><li>Managed mode for Shopify Tax</li><li>Added parseWarnings to ShopifyqlQueryResponse</li><li>Rollouts queries and webhooks in the Admin GraphQL API</li><li>Polaris CDN 1.1 is now stable</li><li>Polaris CDN 1.1 release candidate</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#11</span>
+      <h2>订单后履约与库存细节自动化（买家改单、包装尺寸、取消入库、订阅行项）</h2>
+      <span class="score">7/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>Shopify 新开放买家自助删减未发货行项的 API 与 webhooks、包装尺寸读写、库存发货取消动作、订单 webhook 携带 selling_plan_id、配送选项元字段可被 Functions 读取——售后改单与精细运费计算首次可被应用完整自动化</p>
+    <p><strong>可能产品：</strong>买家自助改单+自动退款/运费重算应用：结合包装尺寸与配送选项元字段，在买家删减商品后自动重算运费、触发部分退款并同步 3PL；面向订阅与多 SKU 中小商家</p>
+    <p><strong>今日验证动作：</strong>在 Shopify App Store 搜索 “order edit” 类应用，统计评分与差评关键词（改单后退款/运费错误），并在 2 个商家社群发帖询问“买家要求改单的处理耗时”</p>
+    <details>
+      <summary>相关信号 5 条</summary>
+      <ul><li>New APIs for buyer-requested order edits</li><li>Manage packed product dimensions with the GraphQL Admin API</li><li>Adding a canceled receive action to the inventory shipments API</li><li>Orders webhooks now include selling_plan_id on line items</li><li>Delivery options in Shopify Functions input now expose their metafields</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#12</span>
+      <h2>草稿订单承载 B2B / 订阅 / 客服代下单，改单与改价能力不足</h2>
+      <span class="score">6/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>2027-01 版本新增草稿订单订阅计划、改单时可编辑手动整单折扣，此前 Markets 定价已作用于草稿订单结账——草稿订单正在成为 B2B 批发、电话下单、订阅销售的核心通道，但商家原生操作仍繁琐</p>
+    <p><strong>可能产品：</strong>销售/客服代下单工作台：基于草稿订单快速报价、套用订阅计划、跨市场价格预览、改单改折扣与审批流，面向 B2B 批发和高客单价商家</p>
+    <p><strong>今日验证动作：</strong>在 Shopify App Store 搜索 &#39;draft order&#39; 类 App，统计评论中的高频抱怨；在 LinkedIn/Reddit 找 5 个做 Shopify 批发的商家，询问当前代下单和改价流程耗时</p>
+    <details>
+      <summary>相关信号 3 条</summary>
+      <ul><li>Edit manual order-level discounts during an order edit</li><li>Add selling plans to draft order line items with the Admin GraphQL API</li><li>Upcoming Markets pricing support for Draft Order checkouts</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#13</span>
+      <h2>多地点/分市场库存规则收紧，导致「有货却买不了」的转化流失</h2>
+      <span class="score">6/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>“Sell from all locations”被移除、购物车数量上限按买家市场区域库存计算、新增 Unlisted 商品状态、配送地址字段重构；多仓多市场商家会出现顾客看到有货但加购失败或被限量的情况，商家难以定位原因</p>
+    <p><strong>可能产品：</strong>市场可售性诊断看板：按国家/市场模拟买家视角，展示每个 SKU 的实际可售数量、被哪些配送区域或地点配置挡住，并给出配置修复建议与缺货告警</p>
+    <p><strong>今日验证动作：</strong>在 Shopify 社区搜索 &#39;only X available&#39; &#39;can&#39;t add to cart market&#39; &#39;sell only within shipping zones&#39; 相关求助帖数量与时间分布；找 3 个多仓跨境店主做 15 分钟访谈</p>
+    <details>
+      <summary>相关信号 4 条</summary>
+      <ul><li>Removal of support for the &quot;Sell from all locations&quot; fulfillable inventory setting</li><li>Cart quantity limits are now determined by market region</li><li>New: Unlisted Product Status</li><li>Cart Delivery Address Management</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#14</span>
+      <h2>AI 辅助 Shopify 开发与上架门槛提高，App 开发者需要更快通过审核</h2>
+      <span class="score">6/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>Dev MCP 已支持 Liquid 校验和 Functions 生成，Polaris 统一为默认 UI 库，App 审核新增自动检查、Built for Shopify 门槛提高，同时分成政策调整；AI 降低了开发门槛但上架合规和质量标准在抬高</p>
+    <p><strong>可能产品：</strong>Shopify App 上架预审 Copilot：基于 MCP 自动检查 Polaris 迁移、性能指标、BFS 要求与审核自动项，输出修复 PR；或面向小开发者的 BFS 认证代办服务</p>
+    <p><strong>今日验证动作：</strong>统计 Shopify App Store 近 3 个月新上架 App 数量及获得 BFS 比例；在 Partner 社区发问卷了解被审核驳回的最常见原因</p>
+    <details>
+      <summary>相关信号 7 条</summary>
+      <ul><li>Shopify Dev MCP now supports Liquid</li><li>Shopify Functions support in Dev Assistant and the shopify.dev MCP server</li><li>Polaris Goes Stable: The Future of Shopify App Development</li><li>More automated checks for app review pre-submission page</li><li>Performance, integration and category-specific requirements come into practice</li><li>Update to Shopify’s app developer revenue share</li><li>Raising the bar: 2025 Shopify Build Awards winners</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#15</span>
+      <h2>应用变现与商家侧分析基础设施（App Pricing、内建 Analytics、Sign in with Shop）</h2>
+      <span class="score">6/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>App Pricing 支持更多计划、免费测试、负数/小数用量事件，并提供存量订阅迁移工具；Shopify Analytics 向应用开放全栈能力；Sign in with Shop 开放给愿望单、补货提醒、会员等店面应用——构建和定价应用的门槛大幅下降</p>
+    <p><strong>可能产品：</strong>基于 Sign in with Shop + 内建 Analytics 的轻量店面应用模板（补货提醒/愿望单），采用用量计费；或为开发者提供 App Pricing 定价实验与迁移顾问服务</p>
+    <p><strong>今日验证动作：</strong>对比 App Store 前 10 个补货提醒/愿望单应用的定价与安装量，评估用 Sign in with Shop 重做一个更低价、免登录摩擦版本的差异化空间</p>
+    <details>
+      <summary>相关信号 4 条</summary>
+      <ul><li>Move existing subscriptions to Shopify App Pricing</li><li>App Pricing: more plans, no-charge plan testing, and negative and fractional App Events</li><li>Full-stack capabilities to power app analytics</li><li>Sign in with Shop opens to storefront apps</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#16</span>
+      <h2>智能选品陈列与跨店铺商品源：商品集合运营精细化</h2>
+      <span class="score">5/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>Collection Sources API 支持多源组合、变体级定位与可共享源；远程商品让店铺可展示来自其他店铺的商品；图片 alt 可翻译、Shop Minis 支持 UGC 商品标注——商品陈列从手工维护走向规则化、跨店铺化</p>
+    <p><strong>可能产品：</strong>规则驱动的智能集合与跨店铺联营陈列工具：按库存、毛利、变体、UGC 热度自动组合集合，支持品牌间共享商品源做联名/分销，并自动多语言化 alt 文本做 SEO</p>
+    <p><strong>今日验证动作：</strong>用 Collection Sources API 2026-07 做一个&#39;按变体库存+销量自动组合集合&#39;的原型；在 Build Award 获奖名单中找陈列/商品类 App，分析其定价与评论以判断市场空位</p>
+    <details>
+      <summary>相关信号 5 条</summary>
+      <ul><li>Introducing the new Collection Sources API</li><li>Improve your theme compatibility with remote products</li><li>Image alt text can now be translated</li><li>Shop Minis February 2026 update</li><li>Meet the 2026 Shopify Build Award winners</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#17</span>
+      <h2>ShopifyQL 开放 API，商家分析与商品排序可程序化</h2>
+      <span class="score">5/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>ShopifyQL 可通过 GraphQL Admin API 查询全量销售/客户/商品分析数据，集合新增 MOST_RELEVANT 排序，单价展示 Liquid 过滤器上线；第三方可直接构建轻量分析与销售优化工具而无需自建数仓</p>
+    <p><strong>可能产品：</strong>自然语言问店铺数据的 AI 分析助手：将商家问题翻译为 ShopifyQL，自动生成周报与异常提醒，并据此建议集合排序和单价展示优化</p>
+    <p><strong>今日验证动作：</strong>用开发店跑 10 条典型商家问题（如‘上周哪个渠道复购率最高’）验证 LLM→ShopifyQL 准确率；查看 App Store 中 AI analytics 类 App 的评论差评点</p>
+    <details>
+      <summary>相关信号 3 条</summary>
+      <ul><li>ShopifyQL now available as `shopifyqlQuery` within the GraphQL Admin API</li><li>Added MOST_RELEVANT value for `CollectionSortOrder`</li><li>New Liquid filter for displaying unit prices</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <span class="rank">#18</span>
+      <h2>线下 POS 扩展能力增强（直连小票打印、版本识别、折扣值修正）</h2>
+      <span class="score">5/10</span>
+    </div>
+    <p><strong>为什么现在：</strong>POS UI 扩展可直接驱动硬件小票打印机、可读取运行版本，并修正百分比折扣返回值——线下门店定制化打印与排障需求可以通过应用满足</p>
+    <p><strong>可能产品：</strong>POS 自定义小票/标签打印扩展：按门店模板打印礼品单、退换货凭证、会员二维码，附带版本诊断面板</p>
+    <p><strong>今日验证动作：</strong>在 Shopify POS 社区和 App Store 搜索 “receipt” 相关应用及差评，统计零售商对小票自定义的抱怨频次</p>
+    <details>
+      <summary>相关信号 3 条</summary>
+      <ul><li>POS UI extensions can now print directly to hardware receipt printers</li><li>Identify the published version running in a POS extension</li><li>POS UI extensions now return percentage values for percentage discounts</li></ul>
+    </details>
+  </section>
+<section class="signals"><h2>Top 信号预览</h2><ol><li><a href="https://shopify.dev/changelog/shopify-build-award-2026" target="_blank" rel="noreferrer">Meet the 2026 Shopify Build Award winners</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/shopify-ai-toolkit-connect-your-ai-tools-to-the-shopify-platform" target="_blank" rel="noreferrer">Introducing the Shopify AI Toolkit</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/introducing-the-new-collections-api" target="_blank" rel="noreferrer">Introducing the new Collection Sources API</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/shop-minis-february-2026-update" target="_blank" rel="noreferrer">Shop Minis February 2026 update</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/meet-shopify-dev-assistant-build-shopify-apps-faster-than-ever" target="_blank" rel="noreferrer">Meet Shopify Dev Assistant: Build Shopify Apps Faster</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/upcoming-markets-pricing-support-for-draft-order-checkouts" target="_blank" rel="noreferrer">Upcoming Markets pricing support for Draft Order checkouts</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/improve-your-theme-compatibility-with-remote-products" target="_blank" rel="noreferrer">Improve your theme compatibility with remote products</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/mark-image-alt-text-as-translatable" target="_blank" rel="noreferrer">Image alt text can now be translated</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/ship-carry-out-in-a-single-order-on-pos-is-now-available-for-retail-pro-merchants-using-eligible-tax-software" target="_blank" rel="noreferrer">Ship and carry out in a single order on POS is now available for Retail Pro Merchants using eligible tax software</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/edit-manual-order-level-discounts-during-an-order-edit" target="_blank" rel="noreferrer">Edit manual order-level discounts during an order edit</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/draft-order-discount-permission" target="_blank" rel="noreferrer">`draftOrderCreate` and `draftOrderUpdate` require the `apply_discounts_to_draft_orders` permission to add discounts</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/you-can-now-see-how-often-your-checkout-and-customer-account-ui-extensions-fail-to-load-because-of-your-app-and-on-which-stores-in-the-dev-dashboard" target="_blank" rel="noreferrer">Dev Dashboard now shows when checkout and customer account UI extensions fail to load</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/estimated-local-currency-prices" target="_blank" rel="noreferrer">Shopify App Store: Estimated local-currency prices</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/shopify-flow-manage-automations-through-admin-api" target="_blank" rel="noreferrer">Shopify Flow: manage automations through AI Toolkit</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/first-sign-ins-to-new-customer-accounts-now-set-customer-state-and-send-customers-enable" target="_blank" rel="noreferrer">First sign-ins to customer accounts now set Customer.state and send customers/enable webhooks</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/add-selling-plans-to-draft-order-line-items-with-the-admin-graphql-api" target="_blank" rel="noreferrer">Add selling plans to draft order line items with the Admin GraphQL API</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/search-brands-that-don-t-sell-on-shopify-in-the-catalog-api-beta" target="_blank" rel="noreferrer">Search brands that don&#39;t sell on Shopify in the Catalog API (beta)</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/build-more-secure-apps-with-shopify-s-ai-toolkit-security-check" target="_blank" rel="noreferrer">Build with confidence: Shopify AI Toolkit&#39;s security check</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/updated-function-syntax-on-the-segment-query-language" target="_blank" rel="noreferrer">Updated function syntax on the segment query language</a><span>https://shopify.dev/changelog/feed.xml</span></li>
+<li><a href="https://shopify.dev/changelog/return-policy-profiles-are-now-available-in-the-graphql-admin-api" target="_blank" rel="noreferrer">Return policy profiles are now available in the GraphQL Admin API</a><span>https://shopify.dev/changelog/feed.xml</span></li></ol></section>
+</main></body></html>
